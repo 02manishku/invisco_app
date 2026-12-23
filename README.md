@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.png">
+  <img src="images/logo-light.png" alt="Invisco" width="190">
+</picture>
+
 # Invisco: AI interview helper for Windows
 
 Practise for an interview out loud. Invisco hears the question, writes it down on your own computer, and drafts a short first answer from your résumé and the job description.
